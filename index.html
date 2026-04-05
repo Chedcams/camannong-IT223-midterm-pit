@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script defer src="script.js"></script>
+    <title>Camannong - Resume</title>
+</head>
+<body>
+    <div class="prelude">
+        <div class="image">
+        <img src="assets/images/profile.png" alt="Profile Picture">
+        </div>
+    <div>
+        <div class="darkmode">
+            <h1>Chedsmet R. Camannong</h1>
+            <button id="darkModeToggle">Dark Mode</button>   
+        </div>
+        <hr>
+        <h2>Contact:</h2>
+        <ul class="contact-list">
+            <li><a href="https://www.facebook.com/chedsmet.camannong" target="_blank" class="btn-contact">Facebook</a></li>
+            <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=cchedsmet@gmail.com" target="_blank" class="btn-contact">cchedsmet@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/chedsmet-camannong-a073a4341/" target="_blank" class="btn-contact">LinkedIn</a></li>
+            <li><a href="https://github.com/Chedcams" target="_blank" class="btn-contact">Github</a></li>
+        </ul>
+    </div>
+    </div>
+   <nav class="nav">
+  <div class="nav-container">
+    <ul class="nav-list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul>
+  </div>
+</nav>
+    <div class="sections-container">
+
+       <!-- ABOUT -->
+<section class="section-block" id="about">
+  <div class="section-label">About</div>
+  <div class="section-content">
+    <p id="aboutText">
+       I’m Ched: an aspiring I.T Professional passionate about making learning exciting and meaningful. I specialize in web development and troubleshooting, and I thrive on turning challenges into creative solutions with ample time and sufficient tools.
+    </p>
+  </div>
+</section>
+        <hr class="section-divider">
+
+        <!-- EDUCATION -->
+        <section class="section-block" id="education">
+            <div class="section-label">Education</div>
+            <div class="section-content">
+                <ul class="edu-list">
+                    <li>
+                        <span class="edu-level">Elementary &amp; Junior High School</span>
+                        <span class="edu-year">S.Y 2012 – 2022</span>
+                        <p class="edu-school">Vita Basic Education School</p>
+                    </li>
+                    <li>
+                        <span class="edu-level">Senior High School &amp; College</span>
+                        <span class="edu-year">S.Y 2022 – 2028</span>
+                        <p class="edu-school">University of Science and Technology of Southern Philippines</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- PROJECTS -->
+        <section class="section-block" id="project">
+            <div class="section-label">Projects</div>
+            <div class="section-content">
+                <div class="projects-grid">
+                    <div class="project-year-group">
+                        <span class="project-year-tag">1st Year</span>
+                        <ul class="project-list">
+                            <li>CRUD Inventory System</li>
+                            <li>Basic Tic-Tac-Toe Game</li>
+                        </ul>
+                    </div>
+                    <div class="project-year-group">
+                        <span class="project-year-tag">2nd Year</span>
+                        <ul class="project-list">
+                            <li>Calculator</li>
+                            <li>Online Webpage Resume</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- SKILLS -->
+        <section class="section-block" id="skills">
+            <div class="section-label">Skills</div>
+            <div class="section-content">
+                <div class="skill-filters" role="group" aria-label="Filter skills by category">
+                    <button class="skill-filter-btn active" data-filter="all">All</button>
+                    <button class="skill-filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="skill-filter-btn" data-filter="backend">Backend</button>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card" data-category="frontend">
+                        <div class="skill-icon"><i class="fa-brands fa-html5" style="color:#e34f26"></i></div>
+                        <h3>HTML</h3>
+                        <div class="skill-bar"><div class="skill-progress" style="width:90%"></div></div>
+                        <p class="skill-level">90%</p>
+                    </div>
+                    <div class="skill-card" data-category="frontend">
+                        <div class="skill-icon"><i class="fa-brands fa-css3-alt" style="color:#1572b6"></i></div>
+                        <h3>CSS</h3>
+                        <div class="skill-bar"><div class="skill-progress" style="width:85%"></div></div>
+                        <p class="skill-level">85%</p>
+                    </div>
+                    <div class="skill-card" data-category="frontend">
+                        <div class="skill-icon"><i class="fa-brands fa-js" style="color:#f7df1e"></i></div>
+                        <h3>JavaScript</h3>
+                        <div class="skill-bar"><div class="skill-progress" style="width:70%"></div></div>
+                        <p class="skill-level">70%</p>
+                    </div>
+                    <div class="skill-card" data-category="frontend">
+                        <div class="skill-icon"><i class="fa-solid fa-dollar-sign" style="color:#0769ad"></i></div>
+                        <h3>jQuery</h3>
+                        <div class="skill-bar"><div class="skill-progress" style="width:45%"></div></div>
+                        <p class="skill-level">45%</p>
+                    </div>
+                    <div class="skill-card" data-category="backend">
+                        <div class="skill-icon"><i class="fa-brands fa-php" style="color:#8892be"></i></div>
+                        <h3>PHP</h3>
+                        <div class="skill-bar"><div class="skill-progress" style="width:82%"></div></div>
+                        <p class="skill-level">82%</p>
+                    </div>
+                    <div class="skill-card" data-category="backend">
+                        <div class="skill-icon"><i class="fa-solid fa-database" style="color:#00758f"></i></div>
+                        <h3>MySQL</h3>
+                        <div class="skill-bar"><div class="skill-progress" style="width:85%"></div></div>
+                        <p class="skill-level">85%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div> 
+
+    <!-- CONTACT SECTION -->
+    <div class="contact-section-wrapper">
+        <div class="contact-section-header">
+            <h2 class="contact-title">Send Me a Message</h2>
+            <p class="contact-subtitle">Have a question or want to work together? Fill out the form below.</p>
+        </div>
+        <div class="contact-wrapper">
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="contactName">
+                            <i class="fa-solid fa-user"></i> Full Name <span class="required">*</span>
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="text" id="contactName" name="name" required
+                                   placeholder="Your full name" autocomplete="name">
+                            <span class="input-icon-status"></span>
+                        </div>
+                        <span class="form-error" id="nameError"><i class="fa-solid fa-circle-exclamation"></i> <span class="err-text"></span></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">
+                            <i class="fa-solid fa-envelope"></i> Email Address <span class="required">*</span>
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="email" id="contactEmail" name="email" required
+                                   placeholder="your@email.com" autocomplete="email">
+                            <span class="input-icon-status"></span>
+                        </div>
+                        <span class="form-error" id="emailError"><i class="fa-solid fa-circle-exclamation"></i> <span class="err-text"></span></span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="contactMessage">
+                        <i class="fa-solid fa-comment-dots"></i> Message <span class="required">*</span>
+                        <span id="charCount" class="char-count-badge">0 / 10 min</span>
+                    </label>
+                    <div class="input-wrapper">
+                        <textarea id="contactMessage" name="message" required rows="6"
+                                  placeholder="Your message here… (minimum 10 characters)"></textarea>
+                    </div>
+                    <span class="form-error" id="messageError"><i class="fa-solid fa-circle-exclamation"></i> <span class="err-text"></span></span>
+                </div>
+
+                <div class="form-footer">
+                    <p class="form-note"><span class="required">*</span> Required fields</p>
+                    <button type="submit" class="btn-send" id="submitBtn">
+                        <span class="btn-send-default">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Send Message</span>
+                        </span>
+                        <span class="btn-send-loading" aria-hidden="true">
+                            <i class="fa-solid fa-circle-notch fa-spin"></i>
+                            <span>Sending…</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div id="formFeedback" class="form-feedback" role="alert"></div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
